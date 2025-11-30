@@ -1,0 +1,2150 @@
+fileFormatVersion: 2
+guid: f8cc1157ec577ab409f428c3e39dd465
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5321823961321727850
+    second: VeredasRotas_0
+  - first:
+      213: 53374593588354611
+    second: VeredasRotas_1
+  - first:
+      213: -8044416570206678883
+    second: VeredasRotas_2
+  - first:
+      213: -1969906440581400201
+    second: VeredasRotas_3
+  - first:
+      213: -3204602048818498183
+    second: VeredasRotas_4
+  - first:
+      213: -7872221142919275777
+    second: VeredasRotas_5
+  - first:
+      213: -147707790811738532
+    second: VeredasRotas_6
+  - first:
+      213: 6599476767238365298
+    second: VeredasRotas_7
+  - first:
+      213: -1645199465576332169
+    second: VeredasRotas_8
+  - first:
+      213: 4484063973128086884
+    second: VeredasRotas_9
+  - first:
+      213: 7517003825900592436
+    second: VeredasRotas_10
+  - first:
+      213: 8115006960095795635
+    second: VeredasRotas_11
+  - first:
+      213: 6896705603824299675
+    second: VeredasRotas_12
+  - first:
+      213: 1280389727672883442
+    second: VeredasRotas_13
+  - first:
+      213: -8209500848731533037
+    second: VeredasRotas_14
+  - first:
+      213: 773852540221892019
+    second: VeredasRotas_15
+  - first:
+      213: 8930793558508776426
+    second: VeredasRotas_16
+  - first:
+      213: -2756203827945859348
+    second: VeredasRotas_17
+  - first:
+      213: -7048491276033137974
+    second: VeredasRotas_18
+  - first:
+      213: 4835223330457672656
+    second: VeredasRotas_19
+  - first:
+      213: 1074890118938676892
+    second: VeredasRotas_20
+  - first:
+      213: -6714381332508777784
+    second: VeredasRotas_21
+  - first:
+      213: 447904820115206721
+    second: VeredasRotas_22
+  - first:
+      213: 628755128147092741
+    second: VeredasRotas_23
+  - first:
+      213: -1205115122224110007
+    second: VeredasRotas_24
+  - first:
+      213: 4092556221518779061
+    second: VeredasRotas_25
+  - first:
+      213: -6273756235945614171
+    second: VeredasRotas_26
+  - first:
+      213: -171242178157669099
+    second: VeredasRotas_27
+  - first:
+      213: -5579226539617960086
+    second: VeredasRotas_28
+  - first:
+      213: 6074202928579991864
+    second: VeredasRotas_29
+  - first:
+      213: 567697046429988277
+    second: VeredasRotas_30
+  - first:
+      213: -611548149587247623
+    second: VeredasRotas_31
+  - first:
+      213: 8781451165831752092
+    second: VeredasRotas_32
+  - first:
+      213: -1649936659814340752
+    second: VeredasRotas_33
+  - first:
+      213: -1691355812099159761
+    second: VeredasRotas_34
+  - first:
+      213: 257340316193239241
+    second: VeredasRotas_35
+  - first:
+      213: -6169118781609865678
+    second: VeredasRotas_36
+  - first:
+      213: 2472882542065507314
+    second: VeredasRotas_37
+  - first:
+      213: -4603261366081792863
+    second: VeredasRotas_38
+  - first:
+      213: -849172785148989308
+    second: VeredasRotas_39
+  - first:
+      213: 5759466570576895865
+    second: VeredasRotas_40
+  - first:
+      213: 5131092916530774548
+    second: VeredasRotas_41
+  - first:
+      213: 7254992399974646267
+    second: VeredasRotas_42
+  - first:
+      213: -5774304305042633479
+    second: VeredasRotas_43
+  - first:
+      213: -3847876796263841248
+    second: VeredasRotas_44
+  - first:
+      213: 482088834263687284
+    second: VeredasRotas_45
+  - first:
+      213: 8682762757826830957
+    second: VeredasRotas_46
+  - first:
+      213: 5615663035932072012
+    second: VeredasRotas_47
+  - first:
+      213: -1778689299737360373
+    second: VeredasRotas_48
+  - first:
+      213: -350398005240502020
+    second: VeredasRotas_49
+  - first:
+      213: -7287352690149531019
+    second: VeredasRotas_50
+  - first:
+      213: -9203229613323730141
+    second: VeredasRotas_51
+  - first:
+      213: 6778895393791381338
+    second: VeredasRotas_52
+  - first:
+      213: -5545377589014565188
+    second: VeredasRotas_53
+  - first:
+      213: -5641823467977829131
+    second: VeredasRotas_54
+  - first:
+      213: -959400039879532724
+    second: VeredasRotas_55
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 28.5
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: VeredasRotas_0
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 439
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 698914cad451526b0800000000000000
+      internalID: -5321823961321727850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasRotas_1
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 439
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33e5ddaf8ef9db000800000000000000
+      internalID: 53374593588354611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasRotas_2
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 439
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d90909320cd7c5090800000000000000
+      internalID: -8044416570206678883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasRotas_3
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 439
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7793460878c79a4e0800000000000000
+      internalID: -1969906440581400201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasRotas_4
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 439
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9753fa15a67f683d0800000000000000
+      internalID: -3204602048818498183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasRotas_5
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 439
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffa1afe449040c290800000000000000
+      internalID: -7872221142919275777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasRotas_6
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 439
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5ecb1efb8c33fdf0800000000000000
+      internalID: -147707790811738532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasRotas_7
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 439
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 270afae772d069b50800000000000000
+      internalID: 6599476767238365298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasRotas_8
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 439
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77409ad7dc31b29e0800000000000000
+      internalID: -1645199465576332169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasRotas_9
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 386
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4652d6c0d689a3e30800000000000000
+      internalID: 4484063973128086884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasRotas_10
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 386
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43d9e022723c15860800000000000000
+      internalID: 7517003825900592436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasRotas_11
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 386
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b91556c5db4e9070800000000000000
+      internalID: 8115006960095795635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasRotas_12
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 386
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9ea464d43506bf50800000000000000
+      internalID: 6896705603824299675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasRotas_13
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 386
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f8500c6cabd4c110800000000000000
+      internalID: 1280389727672883442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasRotas_14
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 386
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 311d610597ef11e80800000000000000
+      internalID: -8209500848731533037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasRotas_15
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 386
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b5a57809c64dba00800000000000000
+      internalID: 773852540221892019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasRotas_16
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 386
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aeb23419c6d80fb70800000000000000
+      internalID: 8930793558508776426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasRotas_17
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 386
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce617b2b83fffb9d0800000000000000
+      internalID: -2756203827945859348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasRotas_18
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 333
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac2ea99678abe2e90800000000000000
+      internalID: -7048491276033137974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasRotas_19
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 333
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0db5c9d300a2a1340800000000000000
+      internalID: 4835223330457672656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasRotas_20
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 333
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9ecaef3ed6caee00800000000000000
+      internalID: 1074890118938676892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasRotas_21
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 333
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c2ec4d90c9b1d2a0800000000000000
+      internalID: -6714381332508777784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasRotas_22
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 333
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 142f6209f07473600800000000000000
+      internalID: 447904820115206721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasRotas_23
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 333
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 505a9ef2579c9b800800000000000000
+      internalID: 628755128147092741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasRotas_24
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 333
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 946616a6e22964fe0800000000000000
+      internalID: -1205115122224110007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasRotas_25
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 333
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b211fe333eabc830800000000000000
+      internalID: 4092556221518779061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasRotas_26
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 333
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a4e11571f32fe8a0800000000000000
+      internalID: -6273756235945614171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasRotas_27
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 280
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51519507520af9df0800000000000000
+      internalID: -171242178157669099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasRotas_28
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 280
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6fb3a0b50b9292b0800000000000000
+      internalID: -5579226539617960086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasRotas_29
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 280
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 839d5ab8167eb4450800000000000000
+      internalID: 6074202928579991864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasRotas_30
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 280
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b57f78b47dd0e700800000000000000
+      internalID: 567697046429988277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasRotas_31
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 280
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fdfdc4b2385387f0800000000000000
+      internalID: -611548149587247623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasRotas_32
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 280
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9967d72f4bfdd970800000000000000
+      internalID: 8781451165831752092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasRotas_33
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 280
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0772fd1895f3a19e0800000000000000
+      internalID: -1649936659814340752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasRotas_34
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 280
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f29890f99d81788e0800000000000000
+      internalID: -1691355812099159761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasRotas_35
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 280
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c0b51577a1429300800000000000000
+      internalID: 257340316193239241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasRotas_36
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 227
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23e04fc4723e26aa0800000000000000
+      internalID: -6169118781609865678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasRotas_37
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 227
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fb5413f191715220800000000000000
+      internalID: 2472882542065507314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasRotas_38
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 227
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a45a6a3d2eed10c0800000000000000
+      internalID: -4603261366081792863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasRotas_39
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 227
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 480f34cd9d12734f0800000000000000
+      internalID: -849172785148989308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasRotas_40
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 227
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97f19fab45cbdef40800000000000000
+      internalID: 5759466570576895865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasRotas_41
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 227
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 412075762dd453740800000000000000
+      internalID: 5131092916530774548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasRotas_42
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 227
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf1c5a03629eea460800000000000000
+      internalID: 7254992399974646267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasRotas_43
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 227
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fccce004dc8ddfa0800000000000000
+      internalID: -5774304305042633479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasRotas_44
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 227
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 022c933d078999ac0800000000000000
+      internalID: -3847876796263841248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasRotas_45
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 174
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47028749d39b0b600800000000000000
+      internalID: 482088834263687284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasRotas_46
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 174
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d62624999be5f7870800000000000000
+      internalID: 8682762757826830957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasRotas_47
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 174
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c48d50337c7deed40800000000000000
+      internalID: 5615663035932072012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasRotas_48
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 174
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b08cd5b7183d057e0800000000000000
+      internalID: -1778689299737360373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasRotas_49
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 174
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf862a7eed2232bf0800000000000000
+      internalID: -350398005240502020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasRotas_50
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 174
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57266ae965f1eda90800000000000000
+      internalID: -7287352690149531019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasRotas_51
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 174
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 323cb7f6d6f874080800000000000000
+      internalID: -9203229613323730141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasRotas_52
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 174
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5f877cc179731e50800000000000000
+      internalID: 6778895393791381338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasRotas_53
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 174
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbeef55a67cda03b0800000000000000
+      internalID: -5545377589014565188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasRotas_54
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 121
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f418b1927734b1b0800000000000000
+      internalID: -5641823467977829131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasRotas_55
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 121
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4f1c713fb68fa2f0800000000000000
+      internalID: -959400039879532724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasRotas_56
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 121
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ceca05fd784143c4c8c27ed0b72bc166
+      internalID: -1541161876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasRotas_57
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 121
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c57786e88da7b33429c52048783afc26
+      internalID: 387663737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasRotas_58
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 121
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a7878876c184a448817366a21bb17d7
+      internalID: 59523497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasRotas_59
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 121
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49d027ad72bd7c94bbc395f0cdec59f3
+      internalID: -78367856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasRotas_60
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 121
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db846b18603c5ef4ea782926bc484942
+      internalID: -528410926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasRotas_61
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 121
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50c2ee8a634242644a0d955b2e628840
+      internalID: -373696639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasRotas_62
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 121
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 864c374f02b3ca7418a81dfcfa7a624a
+      internalID: 824391450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasRotas_63
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 68
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 058af356d78fe7c4e84b0d4b3f68841a
+      internalID: -1301964632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasRotas_64
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 68
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 04731c61c9e35df4ebb2264122e33354
+      internalID: -1058986424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasRotas_65
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 68
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62629610f263447449e5309134d52d02
+      internalID: -1812877626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasRotas_66
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 68
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed77d1105da0fff49a4666b095e979be
+      internalID: -120085601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasRotas_67
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 68
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ecbc3b86dec3b1e489d88beec9d886e8
+      internalID: -2036420089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasRotas_68
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 68
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b54e50eafaf844f44aff65190ae9a005
+      internalID: 867228132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasRotas_69
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 68
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 867eb055b4071b34c9fcce7466157091
+      internalID: -569979111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasRotas_70
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 68
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4c142f462edadb45ba163d635da22a5
+      internalID: -2035358227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasRotas_71
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 68
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8c741754f77e0545a875f5ca09de937
+      internalID: -1354621978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasRotas_72
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 15
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 001636413a5128045aacc0d6c741f979
+      internalID: -533870202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasRotas_73
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 15
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1586de02d744e843931a94dac07d0ca
+      internalID: 1769214141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasRotas_74
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 15
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e0dda22749bb144890d95ff1d1b8957
+      internalID: 1043708911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasRotas_75
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 15
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8893feb51e4fe7248b0d0217c9f08f89
+      internalID: -2143369995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasRotas_76
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 15
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de7d0ed0ba305b74fb6e7a97b85b035f
+      internalID: -364122294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasRotas_77
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 15
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce95dfff852032744bc88dc6309be065
+      internalID: 2082319459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasRotas_78
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 15
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a0d7f1f630f8cd341ae30c6a6ebc0595
+      internalID: -1356928934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasRotas_79
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 15
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6de14a67f5cf074c89513b1eca6bb22
+      internalID: 1869000483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasRotas_80
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 15
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f10eb7041bf05c04a9a9b89bd4595b98
+      internalID: 576285037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 0adcb988368016147874090aff178082
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":53.0,"y":53.0},"gridSpriteOffset":{"x":18.0,"y":8.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      VeredasRotas_0: -5321823961321727850
+      VeredasRotas_1: 53374593588354611
+      VeredasRotas_10: 7517003825900592436
+      VeredasRotas_11: 8115006960095795635
+      VeredasRotas_12: 6896705603824299675
+      VeredasRotas_13: 1280389727672883442
+      VeredasRotas_14: -8209500848731533037
+      VeredasRotas_15: 773852540221892019
+      VeredasRotas_16: 8930793558508776426
+      VeredasRotas_17: -2756203827945859348
+      VeredasRotas_18: -7048491276033137974
+      VeredasRotas_19: 4835223330457672656
+      VeredasRotas_2: -8044416570206678883
+      VeredasRotas_20: 1074890118938676892
+      VeredasRotas_21: -6714381332508777784
+      VeredasRotas_22: 447904820115206721
+      VeredasRotas_23: 628755128147092741
+      VeredasRotas_24: -1205115122224110007
+      VeredasRotas_25: 4092556221518779061
+      VeredasRotas_26: -6273756235945614171
+      VeredasRotas_27: -171242178157669099
+      VeredasRotas_28: -5579226539617960086
+      VeredasRotas_29: 6074202928579991864
+      VeredasRotas_3: -1969906440581400201
+      VeredasRotas_30: 567697046429988277
+      VeredasRotas_31: -611548149587247623
+      VeredasRotas_32: 8781451165831752092
+      VeredasRotas_33: -1649936659814340752
+      VeredasRotas_34: -1691355812099159761
+      VeredasRotas_35: 257340316193239241
+      VeredasRotas_36: -6169118781609865678
+      VeredasRotas_37: 2472882542065507314
+      VeredasRotas_38: -4603261366081792863
+      VeredasRotas_39: -849172785148989308
+      VeredasRotas_4: -3204602048818498183
+      VeredasRotas_40: 5759466570576895865
+      VeredasRotas_41: 5131092916530774548
+      VeredasRotas_42: 7254992399974646267
+      VeredasRotas_43: -5774304305042633479
+      VeredasRotas_44: -3847876796263841248
+      VeredasRotas_45: 482088834263687284
+      VeredasRotas_46: 8682762757826830957
+      VeredasRotas_47: 5615663035932072012
+      VeredasRotas_48: -1778689299737360373
+      VeredasRotas_49: -350398005240502020
+      VeredasRotas_5: -7872221142919275777
+      VeredasRotas_50: -7287352690149531019
+      VeredasRotas_51: -9203229613323730141
+      VeredasRotas_52: 6778895393791381338
+      VeredasRotas_53: -5545377589014565188
+      VeredasRotas_54: -5641823467977829131
+      VeredasRotas_55: -959400039879532724
+      VeredasRotas_56: -1541161876
+      VeredasRotas_57: 387663737
+      VeredasRotas_58: 59523497
+      VeredasRotas_59: -78367856
+      VeredasRotas_6: -147707790811738532
+      VeredasRotas_60: -528410926
+      VeredasRotas_61: -373696639
+      VeredasRotas_62: 824391450
+      VeredasRotas_63: -1301964632
+      VeredasRotas_64: -1058986424
+      VeredasRotas_65: -1812877626
+      VeredasRotas_66: -120085601
+      VeredasRotas_67: -2036420089
+      VeredasRotas_68: 867228132
+      VeredasRotas_69: -569979111
+      VeredasRotas_7: 6599476767238365298
+      VeredasRotas_70: -2035358227
+      VeredasRotas_71: -1354621978
+      VeredasRotas_72: -533870202
+      VeredasRotas_73: 1769214141
+      VeredasRotas_74: 1043708911
+      VeredasRotas_75: -2143369995
+      VeredasRotas_76: -364122294
+      VeredasRotas_77: 2082319459
+      VeredasRotas_78: -1356928934
+      VeredasRotas_79: 1869000483
+      VeredasRotas_8: -1645199465576332169
+      VeredasRotas_80: 576285037
+      VeredasRotas_9: 4484063973128086884
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

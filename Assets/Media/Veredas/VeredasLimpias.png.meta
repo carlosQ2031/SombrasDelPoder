@@ -1,0 +1,1601 @@
+fileFormatVersion: 2
+guid: 3778eca6c8704d246913b5b59f975e25
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6571604207063895830
+    second: VeredasLimpias_0
+  - first:
+      213: 1928398217146065443
+    second: VeredasLimpias_1
+  - first:
+      213: 1514891200356291249
+    second: VeredasLimpias_2
+  - first:
+      213: -7030135570676507018
+    second: VeredasLimpias_3
+  - first:
+      213: -7534257114961671201
+    second: VeredasLimpias_4
+  - first:
+      213: 9173709551663210842
+    second: VeredasLimpias_5
+  - first:
+      213: 1554764817069286848
+    second: VeredasLimpias_6
+  - first:
+      213: -9041337823251279834
+    second: VeredasLimpias_7
+  - first:
+      213: 4557240359519915658
+    second: VeredasLimpias_8
+  - first:
+      213: -4140538584645991656
+    second: VeredasLimpias_9
+  - first:
+      213: -4609802098890646936
+    second: VeredasLimpias_10
+  - first:
+      213: -4102448112097411361
+    second: VeredasLimpias_11
+  - first:
+      213: 1616058319988424620
+    second: VeredasLimpias_12
+  - first:
+      213: 8514723239354272502
+    second: VeredasLimpias_13
+  - first:
+      213: 879450409048443370
+    second: VeredasLimpias_14
+  - first:
+      213: -8444537946006274053
+    second: VeredasLimpias_15
+  - first:
+      213: -5199343905804709811
+    second: VeredasLimpias_16
+  - first:
+      213: -4013375656399618652
+    second: VeredasLimpias_17
+  - first:
+      213: -716802025356821409
+    second: VeredasLimpias_18
+  - first:
+      213: -7991502554030205017
+    second: VeredasLimpias_19
+  - first:
+      213: -650330094035149065
+    second: VeredasLimpias_20
+  - first:
+      213: -4047414161716479961
+    second: VeredasLimpias_21
+  - first:
+      213: 3274596422984690801
+    second: VeredasLimpias_22
+  - first:
+      213: 1147183611228584187
+    second: VeredasLimpias_23
+  - first:
+      213: 8298333714091839416
+    second: VeredasLimpias_24
+  - first:
+      213: 7652552427408760506
+    second: VeredasLimpias_25
+  - first:
+      213: -3555244439201460069
+    second: VeredasLimpias_26
+  - first:
+      213: 8188136821718145994
+    second: VeredasLimpias_27
+  - first:
+      213: -2231479915098443250
+    second: VeredasLimpias_28
+  - first:
+      213: 9061444316730992215
+    second: VeredasLimpias_29
+  - first:
+      213: 5165306248831899685
+    second: VeredasLimpias_30
+  - first:
+      213: -1867213935894774135
+    second: VeredasLimpias_31
+  - first:
+      213: 7880321184486243088
+    second: VeredasLimpias_32
+  - first:
+      213: 7048726119988687554
+    second: VeredasLimpias_33
+  - first:
+      213: 258229820278599961
+    second: VeredasLimpias_34
+  - first:
+      213: 1846990183578900412
+    second: VeredasLimpias_35
+  - first:
+      213: -4448105591834380615
+    second: VeredasLimpias_36
+  - first:
+      213: -713067468883051785
+    second: VeredasLimpias_37
+  - first:
+      213: 6378026818840628235
+    second: VeredasLimpias_38
+  - first:
+      213: 1135981380525597105
+    second: VeredasLimpias_39
+  - first:
+      213: 4392769070063982127
+    second: VeredasLimpias_40
+  - first:
+      213: -4122662330099564813
+    second: VeredasLimpias_41
+  - first:
+      213: -2042545786063456277
+    second: VeredasLimpias_42
+  - first:
+      213: -1355354680971512265
+    second: VeredasLimpias_43
+  - first:
+      213: 3487913958223523689
+    second: VeredasLimpias_44
+  - first:
+      213: 6451312175501350552
+    second: VeredasLimpias_45
+  - first:
+      213: 8503772743620774857
+    second: VeredasLimpias_46
+  - first:
+      213: -5951602647821321
+    second: VeredasLimpias_47
+  - first:
+      213: 9220930020071156378
+    second: VeredasLimpias_48
+  - first:
+      213: -8390555932006750123
+    second: VeredasLimpias_49
+  - first:
+      213: 9019552996225038147
+    second: VeredasLimpias_50
+  - first:
+      213: -4168272798462055323
+    second: VeredasLimpias_51
+  - first:
+      213: 398217354424028877
+    second: VeredasLimpias_52
+  - first:
+      213: 39374685380786659
+    second: VeredasLimpias_53
+  - first:
+      213: 4469676152456656020
+    second: VeredasLimpias_54
+  - first:
+      213: 8755506510156419889
+    second: VeredasLimpias_55
+  - first:
+      213: 157834316640482304
+    second: VeredasLimpias_56
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: VeredasLimpias_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 440
+        width: 60
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61f818e5537033b50800000000000000
+      internalID: 6571604207063895830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasLimpias_1
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 439
+        width: 61
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 322ec7e16fb03ca10800000000000000
+      internalID: 1928398217146065443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasLimpias_2
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 439
+        width: 61
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b21a9e3589f50510800000000000000
+      internalID: 1514891200356291249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasLimpias_3
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 439
+        width: 61
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67e1dfa12f0ff6e90800000000000000
+      internalID: -7030135570676507018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasLimpias_4
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 439
+        width: 60
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdb00487211f07790800000000000000
+      internalID: -7534257114961671201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasLimpias_5
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 439
+        width: 61
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a516e7b9b309f4f70800000000000000
+      internalID: 9173709551663210842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasLimpias_6
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 439
+        width: 61
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c5a0b61d52a39510800000000000000
+      internalID: 1554764817069286848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasLimpias_7
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 439
+        width: 62
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 620ddce1727b68280800000000000000
+      internalID: -9041337823251279834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasLimpias_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 376
+        width: 60
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8e024136f19e3f30800000000000000
+      internalID: 4557240359519915658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasLimpias_9
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 376
+        width: 61
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8138063481ad986c0800000000000000
+      internalID: -4140538584645991656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasLimpias_10
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 376
+        width: 61
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86ad5c23a61b600c0800000000000000
+      internalID: -4609802098890646936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasLimpias_11
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 376
+        width: 61
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fde36f08d2d2117c0800000000000000
+      internalID: -4102448112097411361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasLimpias_12
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 376
+        width: 60
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caf7933da746d6610800000000000000
+      internalID: 1616058319988424620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasLimpias_13
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 376
+        width: 61
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fa897a5caf5a2670800000000000000
+      internalID: 8514723239354272502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasLimpias_14
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 376
+        width: 61
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae987eccc7f643c00800000000000000
+      internalID: 879450409048443370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasLimpias_15
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 376
+        width: 61
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bff3dfbaa79feca80800000000000000
+      internalID: -8444537946006274053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasLimpias_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 313
+        width: 61
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d401b65d34838d7b0800000000000000
+      internalID: -5199343905804709811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasLimpias_17
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 313
+        width: 61
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4adb912ba10ad48c0800000000000000
+      internalID: -4013375656399618652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasLimpias_18
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 313
+        width: 61
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5c73501b586d06f0800000000000000
+      internalID: -716802025356821409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasLimpias_19
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 313
+        width: 61
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a7176594ca781190800000000000000
+      internalID: -7991502554030205017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasLimpias_20
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 251
+        width: 61
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fed94e993099f6f0800000000000000
+      internalID: -650330094035149065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasLimpias_21
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 313
+        width: 61
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 728f0089342b4d7c0800000000000000
+      internalID: -4047414161716479961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasLimpias_22
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 313
+        width: 61
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17c64ced814b17d20800000000000000
+      internalID: 3274596422984690801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasLimpias_23
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 313
+        width: 62
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf8fd679a6d9bef00800000000000000
+      internalID: 1147183611228584187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasLimpias_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 251
+        width: 61
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bf8718eb8a992370800000000000000
+      internalID: 8298333714091839416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasLimpias_25
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 251
+        width: 61
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abe90c443e3533a60800000000000000
+      internalID: 7652552427408760506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasLimpias_26
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 251
+        width: 61
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b90d6bfd40c39aec0800000000000000
+      internalID: -3555244439201460069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasLimpias_27
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 251
+        width: 61
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acb5ec68e0b12a170800000000000000
+      internalID: 8188136821718145994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasLimpias_28
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 251
+        width: 61
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e02732117d03801e0800000000000000
+      internalID: -2231479915098443250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasLimpias_29
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 251
+        width: 62
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 756abb2b897b0cd70800000000000000
+      internalID: 9061444316730992215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasLimpias_30
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 251
+        width: 61
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5281bb59aaadea740800000000000000
+      internalID: 5165306248831899685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasLimpias_31
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 188
+        width: 62
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98e355771d25616e0800000000000000
+      internalID: -1867213935894774135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasLimpias_32
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 188
+        width: 61
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01bb9459d568c5d60800000000000000
+      internalID: 7880321184486243088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasLimpias_33
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 188
+        width: 60
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c271f47f0b12d160800000000000000
+      internalID: 7048726119988687554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasLimpias_34
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 188
+        width: 61
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9117e1447aa659300800000000000000
+      internalID: 258229820278599961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasLimpias_35
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 188
+        width: 60
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb79ad349c3d1a910800000000000000
+      internalID: 1846990183578900412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasLimpias_36
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 188
+        width: 61
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b6784308872542c0800000000000000
+      internalID: -4448105591834380615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasLimpias_37
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 188
+        width: 61
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fab6504aecaa16f0800000000000000
+      internalID: -713067468883051785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasLimpias_38
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 188
+        width: 61
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0c09e8799d438850800000000000000
+      internalID: 6378026818840628235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasLimpias_39
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 125
+        width: 60
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b1afa10c01d3cf00800000000000000
+      internalID: 1135981380525597105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasLimpias_40
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 125
+        width: 61
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f269c71023046fc30800000000000000
+      internalID: 4392769070063982127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasLimpias_41
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 125
+        width: 61
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fef78d147c59c6c0800000000000000
+      internalID: -4122662330099564813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasLimpias_42
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 125
+        width: 61
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be77730fd6b67a3e0800000000000000
+      internalID: -2042545786063456277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasLimpias_43
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 125
+        width: 60
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 736b7004910d03de0800000000000000
+      internalID: -1355354680971512265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasLimpias_44
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 125
+        width: 61
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96f2a07e34f876030800000000000000
+      internalID: 3487913958223523689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasLimpias_45
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 125
+        width: 62
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89619eb3e3aa78950800000000000000
+      internalID: 6451312175501350552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasLimpias_46
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 125
+        width: 61
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cb4a226148730670800000000000000
+      internalID: 8503772743620774857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasLimpias_47
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 63
+        width: 60
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f315568c0bdaeff0800000000000000
+      internalID: -5951602647821321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasLimpias_48
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 60
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9aa319aff257ff70800000000000000
+      internalID: 9220930020071156378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasLimpias_49
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 63
+        width: 61
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 558e0bcb5d1ce8b80800000000000000
+      internalID: -8390555932006750123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasLimpias_50
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 0
+        width: 70
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 347bdc499a3eb2d70800000000000000
+      internalID: 9019552996225038147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasLimpias_51
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 63
+        width: 61
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56ceeb869f15726c0800000000000000
+      internalID: -4168272798462055323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasLimpias_52
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 15
+        width: 83
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dce07d1f290c68500800000000000000
+      internalID: 398217354424028877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasLimpias_53
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 63
+        width: 60
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e9b3475113eb8000800000000000000
+      internalID: 39374685380786659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasLimpias_54
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 0
+        width: 99
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 494b63087ca770e30800000000000000
+      internalID: 4469676152456656020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasLimpias_55
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 63
+        width: 61
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1335e7648cec18970800000000000000
+      internalID: 8755506510156419889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VeredasLimpias_56
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 25
+        width: 97
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 004f8b8897db03200800000000000000
+      internalID: 157834316640482304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: cd9cd9e48c15bd647ae630bf0530cd91
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":1,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      VeredasLimpias_0: 6571604207063895830
+      VeredasLimpias_1: 1928398217146065443
+      VeredasLimpias_10: -4609802098890646936
+      VeredasLimpias_11: -4102448112097411361
+      VeredasLimpias_12: 1616058319988424620
+      VeredasLimpias_13: 8514723239354272502
+      VeredasLimpias_14: 879450409048443370
+      VeredasLimpias_15: -8444537946006274053
+      VeredasLimpias_16: -5199343905804709811
+      VeredasLimpias_17: -4013375656399618652
+      VeredasLimpias_18: -716802025356821409
+      VeredasLimpias_19: -7991502554030205017
+      VeredasLimpias_2: 1514891200356291249
+      VeredasLimpias_20: -650330094035149065
+      VeredasLimpias_21: -4047414161716479961
+      VeredasLimpias_22: 3274596422984690801
+      VeredasLimpias_23: 1147183611228584187
+      VeredasLimpias_24: 8298333714091839416
+      VeredasLimpias_25: 7652552427408760506
+      VeredasLimpias_26: -3555244439201460069
+      VeredasLimpias_27: 8188136821718145994
+      VeredasLimpias_28: -2231479915098443250
+      VeredasLimpias_29: 9061444316730992215
+      VeredasLimpias_3: -7030135570676507018
+      VeredasLimpias_30: 5165306248831899685
+      VeredasLimpias_31: -1867213935894774135
+      VeredasLimpias_32: 7880321184486243088
+      VeredasLimpias_33: 7048726119988687554
+      VeredasLimpias_34: 258229820278599961
+      VeredasLimpias_35: 1846990183578900412
+      VeredasLimpias_36: -4448105591834380615
+      VeredasLimpias_37: -713067468883051785
+      VeredasLimpias_38: 6378026818840628235
+      VeredasLimpias_39: 1135981380525597105
+      VeredasLimpias_4: -7534257114961671201
+      VeredasLimpias_40: 4392769070063982127
+      VeredasLimpias_41: -4122662330099564813
+      VeredasLimpias_42: -2042545786063456277
+      VeredasLimpias_43: -1355354680971512265
+      VeredasLimpias_44: 3487913958223523689
+      VeredasLimpias_45: 6451312175501350552
+      VeredasLimpias_46: 8503772743620774857
+      VeredasLimpias_47: -5951602647821321
+      VeredasLimpias_48: 9220930020071156378
+      VeredasLimpias_49: -8390555932006750123
+      VeredasLimpias_5: 9173709551663210842
+      VeredasLimpias_50: 9019552996225038147
+      VeredasLimpias_51: -4168272798462055323
+      VeredasLimpias_52: 398217354424028877
+      VeredasLimpias_53: 39374685380786659
+      VeredasLimpias_54: 4469676152456656020
+      VeredasLimpias_55: 8755506510156419889
+      VeredasLimpias_56: 157834316640482304
+      VeredasLimpias_6: 1554764817069286848
+      VeredasLimpias_7: -9041337823251279834
+      VeredasLimpias_8: 4557240359519915658
+      VeredasLimpias_9: -4140538584645991656
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

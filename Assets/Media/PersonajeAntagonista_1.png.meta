@@ -1,0 +1,455 @@
+fileFormatVersion: 2
+guid: ca2dc285315433245816f405af34babb
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 454162598435366959
+    second: PersonajeAntagonista_1_0
+  - first:
+      213: -1891691862564684628
+    second: PersonajeAntagonista_1_1
+  - first:
+      213: 8324352928636251219
+    second: PersonajeAntagonista_1_2
+  - first:
+      213: -3855183985123610374
+    second: PersonajeAntagonista_1_3
+  - first:
+      213: -8177699811751292683
+    second: PersonajeAntagonista_1_4
+  - first:
+      213: 3861843443728351779
+    second: PersonajeAntagonista_1_5
+  - first:
+      213: 8471066906950560575
+    second: PersonajeAntagonista_1_6
+  - first:
+      213: -4843351474657140558
+    second: PersonajeAntagonista_1_7
+  - first:
+      213: -1241832000230033217
+    second: PersonajeAntagonista_1_8
+  - first:
+      213: 2368753125997766317
+    second: PersonajeAntagonista_1_9
+  - first:
+      213: -6799713445276143330
+    second: PersonajeAntagonista_1_10
+  - first:
+      213: -5293542997583689727
+    second: PersonajeAntagonista_1_11
+  - first:
+      213: -2244854810352337102
+    second: PersonajeAntagonista_1_12
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: PersonajeAntagonista_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 253
+        width: 108
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f28220e1a728d4600800000000000000
+      internalID: 454162598435366959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PersonajeAntagonista_1_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 126
+        width: 108
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cacb55b064c5fb5e0800000000000000
+      internalID: -1891691862564684628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PersonajeAntagonista_1_2
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 253
+        width: 106
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35ca85062ea068370800000000000000
+      internalID: 8324352928636251219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PersonajeAntagonista_1_3
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 250
+        width: 122
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af0bee65792af7ac0800000000000000
+      internalID: -3855183985123610374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PersonajeAntagonista_1_4
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 126
+        width: 112
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f019c83959f28e80800000000000000
+      internalID: -8177699811751292683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PersonajeAntagonista_1_5
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 253
+        width: 113
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3228991b626089530800000000000000
+      internalID: 3861843443728351779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PersonajeAntagonista_1_6
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 126
+        width: 109
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3bea5168764f8570800000000000000
+      internalID: 8471066906950560575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PersonajeAntagonista_1_7
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 0
+        width: 122
+        height: 377
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b062b6be75f8ccb0800000000000000
+      internalID: -4843351474657140558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PersonajeAntagonista_1_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 108
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb87393106024cee0800000000000000
+      internalID: -1241832000230033217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PersonajeAntagonista_1_9
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 0
+        width: 132
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da661bbfa608fd020800000000000000
+      internalID: 2368753125997766317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PersonajeAntagonista_1_10
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 123
+        width: 122
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e113edfd5a092a1a0800000000000000
+      internalID: -6799713445276143330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PersonajeAntagonista_1_11
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 0
+        width: 110
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10884c9a0be8986b0800000000000000
+      internalID: -5293542997583689727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PersonajeAntagonista_1_12
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 0
+        width: 120
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23f3f98917ca8d0e0800000000000000
+      internalID: -2244854810352337102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      PersonajeAntagonista_1_0: 454162598435366959
+      PersonajeAntagonista_1_1: -1891691862564684628
+      PersonajeAntagonista_1_10: -6799713445276143330
+      PersonajeAntagonista_1_11: -5293542997583689727
+      PersonajeAntagonista_1_12: -2244854810352337102
+      PersonajeAntagonista_1_2: 8324352928636251219
+      PersonajeAntagonista_1_3: -3855183985123610374
+      PersonajeAntagonista_1_4: -8177699811751292683
+      PersonajeAntagonista_1_5: 3861843443728351779
+      PersonajeAntagonista_1_6: 8471066906950560575
+      PersonajeAntagonista_1_7: -4843351474657140558
+      PersonajeAntagonista_1_8: -1241832000230033217
+      PersonajeAntagonista_1_9: 2368753125997766317
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
