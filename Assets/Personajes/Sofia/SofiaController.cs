@@ -41,16 +41,7 @@ public class SofiaController : MonoBehaviour
             groundLayer
         );
 
-        // Log solo si cambia el estado
-        if (isGrounded != lastGroundedState)
-        {
-            if (isGrounded)
-                Debug.Log("TOCANDO SUELO");
-            else
-                Debug.Log("EN EL AIRE");
-
-            lastGroundedState = isGrounded;
-        }
+        
 
         // Celda del tilemap
         Vector3Int cell = tilemap.WorldToCell(transform.position);

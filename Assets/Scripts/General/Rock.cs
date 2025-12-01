@@ -36,7 +36,7 @@ public class Rock : MonoBehaviour
         tilemap.SetTile(cellPos, tileRoto);
         RockSpawner.posicionesRoca.Add(cellPos);
 
-        Debug.Log("Roca rompió tile en: " + cellPos);
+        //Debug.Log("Roca rompió tile en: " + cellPos);
 
         Destroy(gameObject);
     }
